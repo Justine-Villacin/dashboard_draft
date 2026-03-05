@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Bléum Nails</title>
+    <link rel="icon" type="image/png" href="../images/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/services.css">
+    <style>
+        /* Specific Fix for Price Tag inside generated cards */
+        .service-price {
+            font-size: 18px;
+            color: #6c99e8; /* Accent Blue */
+            font-weight: bold;
+            margin: 10px 0;
+            font-family: sans-serif;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Bléum Nails</div>
+        <div class="hamburger" id="hamburgerBtn"><i class="fa-solid fa-bars"></i></div>
+        <div class="menu" id="navMenu">
+            <a href="../home_dashboard.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html" style="color: var(--accent-blue);">Services</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="blogs.html">Blogs</a>
+            <a href="faqs.html">FAQs</a>
+            <a href="feedback.html">Feedback</a>
+            <a href="contact.html">Contact</a>
+            <button class="btn-appointment" onclick="window.location.href='../entry/login.html'">Appointment</button>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h1>Our Treatments</h1>
+        <p>Curated services for your nail care needs.</p>
+    </div>
+
+    <div class="services-container">
+        
+        <div class="services-grid" id="activeServicesGrid">
+            </div>
+
+        <div class="coming-soon-section">
+            <h2 class="coming-soon-title">More to Come</h2>
+            
+            <div class="services-grid" id="comingSoonGrid">
+                </div>
+        </div>
+
+    </div>
+
+    <script src="../js/services.js"></script>
+
+</body>
+</html>
